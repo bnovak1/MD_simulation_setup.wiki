@@ -1,4 +1,4 @@
-Convert polylactic acid built with <a href="https://www.charmm-gui.org/?doc=input/polymer">CHARMM-GUI Polymer Builder</a> to poly(lactic-*co*-gylcolic acid) 50:50. Could easily be extended to arbitrary ratios of monomer types.
+Convert polylactic acid built with <a href="https://www.charmm-gui.org/?doc=input/polymer">CHARMM-GUI Polymer Builder</a> to poly(lactic-*co*-gylcolic acid) 50:50. Could easily be extended to arbitrary ratios of monomer types. Also see this [post](https://wp.me/p9QWVm-2F).
 
 ### scripts/PLA_chains_to_PDB.tcl
 
