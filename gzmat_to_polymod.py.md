@@ -1,4 +1,4 @@
-Convert a Gaussian gzmat file (```infile```) for a monomer with ```nbackbone``` backbone atoms to a Z-matrix file for use with NanoHUB Polymer Modeler.
+Convert a Gaussian gzmat file (```infile```) for a monomer with ```nbackbone``` backbone atoms to a Z-matrix file for use with NanoHUB Polymer Modeler. Gaussian gzmat files can be created from other types of structure files using Open Babel. See this [post](https://wp.me/p9QWVm-1R).
 
 Usage: ```python gzmat_to_polymod.py infile nbackbone```
 
